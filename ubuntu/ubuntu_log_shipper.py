@@ -124,4 +124,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-ubuntu@ubuntu:~/blue-team-project-2$ 
